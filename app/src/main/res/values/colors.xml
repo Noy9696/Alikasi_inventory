@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+   <color name="primary_blue">#1565C0</color>
+<color name="primary_blue_light">#42A5F5</color>
+<color name="primary_blue_extra_light">#E3F2FD</color>
+<color name="primary_blue_dark">#0D47A1</color>
+
+    <!-- Accent Colors -->
+<color name="accent_green">#66BB6A</color>
+<color name="accent_orange">#FFA726</color>
+<color name="accent_red">#FF7043</color>
+
+    <!-- Neutral Colors -->
+<color name="background_light">#F5F9FC</color>
+<color name="gray_light">#ECEFF1</color>
+<color name="gray_medium">#B0BEC5</color>
+<color name="gray_dark">#78909C</color>
+<color name="text_primary">#37474F</color>
+<color name="text_secondary">#607D8B</color>
+
+    <!-- Status Bar -->
+<color name="status_bar">#0D47A1</color>
+
+    <!-- Material Design Colors -->
+<color name="colorPrimary">#1565C0</color>
+<color name="colorPrimaryDark">#0D47A1</color>
+<color name="colorAccent">#42A5F5</color>
+
+    <!-- Card Colors -->
+<color name="card_background">#FFFFFF</color>
+<color name="card_shadow">#1A000000</color>
+</resources>

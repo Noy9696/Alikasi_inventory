@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Spinner
+            android:id="@+id/spinnerBarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:spinnerMode="dropdown" />
+
+        <EditText
+            android:id="@+id/etJumlah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Jumlah"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnTambahItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tambah ke Keranjang" />
+
+        <LinearLayout
+            android:id="@+id/listItemContainer"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="10dp" />
+
+        <TextView
+            android:id="@+id/tvTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: Rp0"
+            android:textSize="18sp"
+            android:paddingTop="10dp" />
+
+        <EditText
+            android:id="@+id/etPembayaran"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nominal Pembayaran"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/btnSimpanTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Transaksi"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+</ScrollView>

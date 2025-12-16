@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Inventory</string>
+
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- Navigation Header -->
+    <string name="nav_user_name">Nama Pengguna</string>
+    <string name="nav_user_role">Pemilik Warung</string>
+
+    <!-- Menu Items -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_data_barang">Data Barang</string>
+    <string name="nav_kategori">Kategori</string>
+    <string name="nav_transaksi">Transaksi</string>
+    <string name="nav_laporan">Laporan</string>
+    <string name="nav_pelanggan">Pelanggan</string>
+    <string name="nav_pengaturan">Pengaturan</string>
+    <string name="nav_logout">Logout</string>
+</resources>
